@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Jogo: Ordene a Frase</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="card" role="application">
+      <header>
+        <div>
+          <h1>Jogo: Ordene a Frase — Professor José</h1>
+          <div class="meta">
+            Arraste as palavras para formar a frase correta. Interface em
+            Português.
+          </div>
+        </div>
+        <div class="meta">Pontuação: <span id="score">0</span></div>
+      </header>
+
+      <section class="board">
+        <div class="left">
+          <div class="sentence-target small">
+            Frase original para referência (apenas depois de errar):
+            <span id="original" style="font-weight: 700"></span>
+          </div>
+
+          <div class="slots" id="slots" aria-label="slots para palavras">
+            <!-- slots gerados por JS -->
+          </div>
+
+          <div class="bank" id="bank" aria-label="banco de palavras">
+            <!-- palavras geradas por JS -->
+          </div>
+
+          <div class="controls">
+            <button id="check">Verificar</button>
+            <button class="secondary" id="shuffle">Embaralhar</button>
+            <button class="secondary" id="clear">Limpar</button>
+            <button class="secondary" id="prev">Anterior</button>
+            <button class="secondary" id="next">Próxima</button>
+          </div>
+
+          <div class="feedback" id="feedback"></div>
+          <div class="hint" id="hint"></div>
+        </div>
+
+        <aside class="right">
+          <div class="info">
+            <div class="stat">
+              <div>Tempo</div>
+              <div id="timer">00:30</div>
+            </div>
+            <div class="stat">
+              <div>Tentativas</div>
+              <div id="tries">0</div>
+            </div>
+            <div class="stat">
+              <div>Acertos</div>
+              <div id="wins">0</div>
+            </div>
+          </div>
+
+          <div class="footer">
+            Dica do professor: pratique a ordem das palavras em inglês —
+            sujeito, verbo, objeto. Ex.: *I want to ride a bicycle.*
+          </div>
+        </aside>
+      </section>
+    </div>
+    <script src="/js/game.js"></script>
+  </body>
+</html>
